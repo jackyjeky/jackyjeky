@@ -10,11 +10,11 @@ Saya lebih suka membuat alat yang benar-benar dipakai daripada proyek contoh. Du
 |---|---|
 | [`auron`](https://github.com/jackyjeky/auron) | AURON ? asisten AI lokal Windows (OpenCode brain, Voice Core HUD, verified window control) |
 | [polytron-wifi-controller](https://github.com/jackyjeky/polytron-wifi-controller) | Firmware ESP8266 (1.600+ baris C++) untuk mengendalikan AC Polytron dan TV TCL dari jaringan lokal — REST API, OTA, otomasi kehadiran. Dipakai tiap hari di tempat tinggal saya. |
-| [KosMate](https://github.com/jackyjeky/KosMate) | Prototipe platform layanan anak kos di Malang (statis, HTML/CSS/JS). Dasar proposal Business Plan Hology. |
+| [KosMate](https://github.com/jackyjeky/kosmate) | Prototipe platform layanan anak kos di Malang (statis, HTML/CSS/JS). Dasar proposal Business Plan Hology. |
 | [belajar-inggris](https://github.com/jackyjeky/belajar-inggris) | Latihan bahasa Inggris bergaya Duolingo, 16 pelajaran, satu file HTML, jalan offline. Dibuat untuk menyiapkan Duolingo English Test. |
 | [kalender-beasiswa](https://github.com/jackyjeky/kalender-beasiswa) | Kalender beasiswa yang mengurutkan program berdasarkan bisa-tidaknya didaftar hari ini — plus pengawas otomatis di GitHub Actions. |
 | [beasiswa-publik](https://github.com/jackyjeky/beasiswa-publik) | Direktori pencarian beasiswa untuk umum ([situs](https://jackyjeky.github.io/beasiswa-publik/)): cari, saring jenjang/kategori, detail syarat, kalender tenggat. Sumber: situs resmi, Pameran Kampus, INDBeasiswa. |
-| [cv](https://github.com/jackyjeky/cv) | CV satu halaman (PDF) dengan skrip build reportlab. |
+| [cv](https://github.com/jackyjeky/dzaky-afandi-cv) | CV satu halaman (PDF) dengan skrip build reportlab. |
 
 ## Alat
 
