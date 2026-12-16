@@ -12,6 +12,8 @@ Saya lebih suka membuat alat yang benar-benar dipakai daripada proyek contoh. Du
 | [KosMate](https://github.com/jackyjeky/KosMate) | Prototipe platform layanan anak kos di Malang (statis, HTML/CSS/JS). Dasar proposal Business Plan Hology. |
 | [belajar-inggris](https://github.com/jackyjeky/belajar-inggris) | Latihan bahasa Inggris bergaya Duolingo, 16 pelajaran, satu file HTML, jalan offline. Dibuat untuk menyiapkan Duolingo English Test. |
 | [kalender-beasiswa](https://github.com/jackyjeky/kalender-beasiswa) | Kalender beasiswa yang mengurutkan program berdasarkan bisa-tidaknya didaftar hari ini — plus pengawas otomatis di GitHub Actions. |
+| [beasiswa-publik](https://github.com/jackyjeky/beasiswa-publik) | Direktori pencarian beasiswa untuk umum ([situs](https://jackyjeky.github.io/beasiswa-publik/)): cari, saring jenjang/kategori, detail syarat, kalender tenggat. Sumber: situs resmi, Pameran Kampus, INDBeasiswa. |
+| [cv](https://github.com/jackyjeky/cv) | CV satu halaman (PDF) dengan skrip build reportlab. |
 
 ## Alat
 
